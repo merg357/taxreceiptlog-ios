@@ -1,0 +1,8 @@
+{
+  "appId": "com.mergifystudios.taxreceiptlog",
+  "appName": "TaxReceiptLog",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
