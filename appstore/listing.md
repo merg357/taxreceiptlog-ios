@@ -1,13 +1,13 @@
-# Tax Receipt Log — App Store Connect listing pack (PREPARED, not submitted)
+# Tax Receipt Log — App Store Connect listing pack (paid-upfront copy, 2026-12-26)
 
 Copy mirrors the live Google Play listing for the same app (source:
 `/home/hatch/workspace/google-play-apps/tax-receipt-log/release/listing/listing-text.md`),
-with store wording adapted for the App Store. Pricing parity verified
-2026-12-14 from the shipped core + BUILD-RECORD.md: FREE (up to 30
-receipts, a photo attached to any receipt, seven sorting categories,
-current-year totals) + $0.99 `pro_unlock` IAP (unlimited receipts,
-all-years totals, CSV + PDF + photo-ZIP accountant export, backup &
-restore), one time, no subscription.
+with store wording adapted for the App Store. Pricing verified
+2026-12-26 from the shipped UNLOCKED core: $0.99 PAID-UPFRONT —
+every feature included (unlimited receipts, a photo attached to any
+receipt, seven sorting categories, totals for every tax year,
+accountant export: CSV + PDF + photo-ZIP, backup & restore).
+NO in-app purchases.
 
 ## Identity
 - **Name:** `Tax Receipt Log: Tax Totals` (27 — exact Play title parity)
@@ -15,11 +15,11 @@ restore), one time, no subscription.
 - **Bundle ID:** com.mergifystudios.taxreceiptlog
 - **SKU:** taxreceiptlog-ios
 - **Categories:** Finance (primary) — Play: Finance
-- **Price:** Free app + one $0.99 non-consumable IAP `pro_unlock` (StoreKit product `taxreceiptlog_pro_unlock`, submitted with the version; paywall screenshot in the review pack). No subscriptions.
+- **Price:** $0.99 paid download. No IAP, no subscriptions, no ads.
 - **Age rating:** expected 4+ (questionnaire at submission; no objectionable content).
 
 ## Promotional text (170 chars)
-Every January the same scramble for receipts. Tax Receipt Log is a notebook, not a service: log the receipt, keep its photo, total by tax year — all on your phone.
+Every January the same scramble for receipts. Tax Receipt Log is a notebook, not a service: log the receipt, keep its photo, total by tax year — pay once, everything included.
 
 ## Description
 Every January the same scramble: dig through email, glove boxes and
@@ -60,20 +60,21 @@ Tax Receipt Log makes no network connections at all. There is no account,
 no cloud, and no ads — your receipts cannot leave your phone through
 the app. The only way anything leaves is an export you tap yourself.
 
-FREE, FOREVER
-• Up to 30 receipts, kept forever
+EVERYTHING INCLUDED
+• Unlimited receipts, kept forever
 • A photo attached to any receipt
 • Seven plain sorting categories
-• This year's totals, by category
-
-PRO — $0.99, ONE TIME (no subscription, ever)
-• Unlimited receipts
-• Totals for every tax year
+• Totals for every tax year, by category
 • Accountant export: CSV spreadsheet + PDF year summary
 • Photo ZIP — every receipt photo, named by date and store
 • Backup & restore — your log, in a plain file you own
+• Everything on your phone — no account
 
-One payment. No subscription. Yours for good.
+ONE PRICE, EVERYTHING INCLUDED
+Tax Receipt Log is a paid app, bought once at download for $0.99. Every
+feature is unlocked from the first open. There are no in-app purchases,
+no subscription, and no features held back behind a second paywall.
+What you buy is the whole app.
 
 Built by Mergify Studios. One person, one price, no games.
 
@@ -93,10 +94,9 @@ never leave the device except by an export the user taps. Declare
 
 ## App Review Information
 - **Sign-in required:** No.
-- **Notes:** see the app's BUILD-RECORD-IOS.md for the bridge surface and
-  the iOS cuts applied to the core (promo-code entry removed on iOS per
-  the fleet ruling; the free tier is never paywalled beyond the filed
-  30-receipt cap; Pro is the $0.99 non-consumable `pro_unlock`).
-  Log-only discipline: the app is a record-keeping log, not tax advice;
-  in-app honesty lines ("A log only — not tax advice…") are carried
-  verbatim from the Android build.
+- **Notes:** Paid-upfront build — no paywall, no IAP, nothing held back;
+  every feature is unlocked. See the app's BUILD-RECORD-IOS.md for the
+  bridge surface and the iOS cuts applied to the core (promo-code entry
+  removed on iOS per the fleet ruling). Log-only discipline: the app is
+  a record-keeping log, not tax advice; in-app honesty lines ("A log
+  only — not tax advice…") are carried verbatim from the Android build.

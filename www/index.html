@@ -111,7 +111,7 @@ ol.howto{padding-left:22px} ol.howto li{margin:7px 0}
     <div class="t">Tax Receipt Log</div>
     <div class="s">Every receipt, ready for your accountant</div>
   </div>
-  <button id="prochip" data-act="go-more">PRO &middot; $0.99</button>
+  <button id="prochip" class="owned" data-act="go-more">PRO &middot; INCLUDED</button>
 </header>
 <main>
   <!-- ============ HOME / LANDING ============ -->
@@ -130,9 +130,9 @@ ol.howto{padding-left:22px} ol.howto li{margin:7px 0}
       <button class="btn ghost" style="flex:1" data-act="go-totals">Year totals</button>
     </div>
     <div id="freemeter" style="margin-top:14px">
-      <div class="row" style="justify-content:space-between"><span class="small muted">Free receipts used</span><span class="small num" id="freemeter-n">0 of 30</span></div>
+      <div class="row" style="justify-content:space-between"><span class="small muted">Receipts logged</span><span class="small num" id="freemeter-n">0 of 30</span></div>
       <div class="meter"><i id="freemeter-bar" style="width:0%"></i></div>
-      <p class="tiny muted" style="margin:2px 0 0">Pro removes the cap — $0.99, one time.</p>
+      <p class="tiny muted" style="margin:2px 0 0">Unlimited receipts — everything included.</p>
     </div>
     <div class="grid3" style="margin-top:14px">
       <div class="stat"><div class="bignum num" id="stat-total">0</div><div class="tiny muted">RECEIPTS KEPT</div></div>
@@ -146,17 +146,10 @@ ol.howto{padding-left:22px} ol.howto li{margin:7px 0}
       <p><strong>No scanning, no reading your receipts.</strong> This app never tries to read a photo or guess an amount — you type the numbers, so the totals are exactly what you entered. The photo is just kept with the entry, like stapling the paper to the page.</p>
     </div>
     <div class="strip"><strong>A log only — not tax advice.</strong> Tax Receipt Log keeps records; it does not tell you what is deductible and it does not prepare or file taxes. The category names are labels for sorting your own receipts. What counts, and what you can claim, is decided by your accountant — bring them the export and talk it through.</div>
-    <div class="grid2">
-      <div class="card" style="margin-bottom:0">
-        <h3>Free</h3>
-        <div class="pill" style="margin:8px 0">FREE, FOREVER</div>
-        <p class="small" style="margin:6px 0">&#10003; Up to 30 receipts, kept forever<br>&#10003; Photo attached to any receipt<br>&#10003; Seven plain sorting categories<br>&#10003; This year&rsquo;s totals, by category<br>&#10003; Everything on your phone — no account</p>
-      </div>
-      <div class="card" style="margin-bottom:0">
-        <h3>Pro</h3>
-        <div class="pill" style="margin:8px 0; background:var(--accent); color:var(--accent-ink)">$0.99 &middot; ONE TIME</div>
-        <p class="small" style="margin:6px 0">&#10003; Unlimited receipts<br>&#10003; Totals for every tax year<br>&#10003; Accountant export: CSV + PDF summary<br>&#10003; Photo ZIP — every receipt photo, named and dated<br>&#10003; Backup &amp; restore in a file you own</p>
-      </div>
+    <div class="card">
+        <h3>Everything included</h3>
+        <div class="pill" style="margin:8px 0; background:var(--accent); color:var(--accent-ink)">PAID UPFRONT &middot; EVERYTHING INCLUDED</div>
+        <p class="small" style="margin:6px 0">&#10003; Unlimited receipts, kept forever<br>&#10003; Photo attached to any receipt<br>&#10003; Seven plain sorting categories<br>&#10003; Totals for every tax year, by category<br>&#10003; Accountant export: CSV + PDF summary<br>&#10003; Photo ZIP — every receipt photo, named and dated<br>&#10003; Backup &amp; restore in a file you own<br>&#10003; Everything on your phone — no account</p>
     </div>
     <div class="card">
       <h3>How to use Tax Receipt Log</h3>
@@ -168,7 +161,7 @@ ol.howto{padding-left:22px} ol.howto li{margin:7px 0}
         <li>Add a note if future-you will wonder what it was for, then save.</li>
         <li>Your receipts list groups everything by month; tap any entry to see it, fix it, or delete it.</li>
         <li><strong>Totals</strong> adds up any tax year by category — the numbers your accountant asks for first.</li>
-        <li>At tax time, open More and send the accountant export (Pro): a CSV, a one-page PDF summary, and a ZIP of every photo, named by date and store.</li>
+        <li>At tax time, open More and send the accountant export: a CSV, a one-page PDF summary, and a ZIP of every photo, named by date and store.</li>
       </ol>
     </div>
     <p class="tiny muted" style="text-align:center; margin:18px 0 4px">Tax Receipt Log has no internet permission at all — your receipts physically cannot leave this phone through the app, except in exports you tap yourself.</p>
@@ -184,9 +177,9 @@ ol.howto{padding-left:22px} ol.howto li{margin:7px 0}
       <button class="btn block" data-act="add-open">Log your first receipt</button>
     </div>
     <div class="lock" id="loglock" style="display:none; margin-top:14px">
-      <p style="margin:0 0 8px"><strong>Older years are Pro</strong></p>
-      <p class="small muted" style="margin:0 0 10px">Free keeps your current year in front of you. Every year, unlimited receipts and the full export are Pro — $0.99, one time.</p>
-      <button class="btn" data-act="go-more">See Pro</button>
+      <p style="margin:0 0 8px"><strong>Older years are included</strong></p>
+      <p class="small muted" style="margin:0 0 10px">Every year is open — unlimited receipts and the full export are included.</p>
+      <button class="btn" data-act="go-more">Everything included</button>
     </div>
   </section>
 
@@ -205,17 +198,17 @@ ol.howto{padding-left:22px} ol.howto li{margin:7px 0}
       <div id="totals-body"></div>
     </div>
     <div class="lock" id="totalslock" style="display:none">
-      <p style="margin:0 0 8px"><strong>Every year&rsquo;s totals are Pro</strong></p>
-      <p class="small muted" style="margin:0 0 10px">Free shows the current tax year. Pro opens every year you&rsquo;ve logged — $0.99, one time.</p>
-      <button class="btn" data-act="go-more">See Pro</button>
+      <p style="margin:0 0 8px"><strong>Every year&rsquo;s totals are included</strong></p>
+      <p class="small muted" style="margin:0 0 10px">Every year you&rsquo;ve logged is open — everything is included.</p>
+      <button class="btn" data-act="go-more">Everything included</button>
     </div>
   </section>
 
   <!-- ============ MORE ============ -->
   <section class="view" id="v-more">
     <div class="card">
-      <h3 id="prohead">Tax Receipt Log Pro</h3>
-      <p class="small" id="prodesc">One payment of $0.99. No subscription, no account, nothing recurring — the way the incumbents should have sold it.</p>
+      <h3 id="prohead">Tax Receipt Log — everything included</h3>
+      <p class="small" id="prodesc">Paid once at download for $0.99. Every feature is included — no in-app purchases, no subscription, no account, nothing held back.</p>
       <div id="profeatures" class="small" style="margin:8px 0">
         &#10003; Unlimited receipts — no cap<br>
         &#10003; Totals for every tax year<br>
@@ -223,12 +216,9 @@ ol.howto{padding-left:22px} ol.howto li{margin:7px 0}
         &#10003; Photo ZIP — every receipt photo, named and dated<br>
         &#10003; Backup &amp; restore in a plain file you own
       </div>
-      <button class="btn block" id="buybtn" data-act="buy">Unlock Pro &middot; $0.99</button>
-      <button class="btn ghost block" id="restorebtn" data-act="restore-purchase" style="margin-top:8px">Restore purchase</button>
-      <p class="tiny muted" id="billingnote" style="margin-top:10px"></p>
     </div>
     <div class="card">
-      <h3>Accountant export <span class="pill" style="margin-left:6px">PRO</span></h3>
+      <h3>Accountant export <span class="pill" style="margin-left:6px">INCLUDED</span></h3>
       <p class="small muted">Files land in this app&rsquo;s downloads folder on your phone. Exports cover every receipt on the phone, all years.</p>
       <button class="btn block" data-act="export-csv">Receipts spreadsheet (CSV)</button>
       <button class="btn ghost block" data-act="export-pdf" style="margin-top:8px">Year summary (PDF)</button>
@@ -246,7 +236,7 @@ ol.howto{padding-left:22px} ol.howto li{margin:7px 0}
       <h3>About this log</h3>
       <p class="small">Tax Receipt Log is a record-keeping notebook. <strong>It is not tax advice</strong> and it does not prepare, file, or check taxes. It never reads your receipt photos — amounts are the numbers you typed. Keep your paper originals; laws about what records to keep, and for how long, are a question for your accountant.</p>
       <div class="kv"><span>Appearance</span><button class="btn ghost" style="min-height:40px; padding:6px 14px" data-act="theme" id="themebtn">Dark</button></div>
-      <div class="kv"><span>Pro status</span><span id="more-prostatus">Not active</span></div>
+      <div class="kv"><span>Edition</span><span id="more-prostatus">Full edition — everything included</span></div>
       <div class="kv"><span>Receipts stored</span><span class="num" id="more-count">0</span></div>
     </div>
     <div class="card">
@@ -324,11 +314,9 @@ ol.howto{padding-left:22px} ol.howto li{margin:7px 0}
       receipts:[{id, ts, vendor, cents, category, note, photo}]}
      photo = downscaled JPEG data URL or null; money is integer cents so
      totals are exact.
-   Pro: localStorage 'taxreceiptlog_pro' === '1' + 'taxreceiptlog_pro_src'
-   ('purchase'). Set by the billing bridge after a real App Store
-   ownership check.
-   Free tier: up to 30 receipts; Totals shows the current tax year only;
-   older years in the Receipts list are locked behind Pro. */
+   Full edition (paid upfront): entitlement is pinned true in this
+   iOS build — unlimited receipts, totals for every tax year, and the
+   full accountant export are all included; there is no paywall. */
 var LS='taxreceiptlog_v1', LSP='taxreceiptlog_pro', LSPS='taxreceiptlog_pro_src';
 var FREE_CAP=30;
 var CATS=['Business expense','Mileage & car','Charitable','Medical','Home office','Education','Other'];
@@ -351,7 +339,7 @@ function load(){
   return blankState();
 }
 function save(){try{localStorage.setItem(LS,JSON.stringify(S));return true}catch(e){return false}}
-function isPro(){try{return localStorage.getItem(LSP)==='1'}catch(e){return false}}
+function isPro(){return true}
 function proSrc(){try{return localStorage.getItem(LSPS)||''}catch(e){return ''}}
 function setPro(v,src){try{localStorage.setItem(LSP,v?'1':'0');if(v&&src)localStorage.setItem(LSPS,src)}catch(e){}}
 function $(id){return document.getElementById(id)}
@@ -392,7 +380,7 @@ function parseAmount(str){
 function render(){renderHome();renderLog();renderTotals();renderMore();
   document.querySelectorAll('#tabbar button').forEach(function(b){b.classList.toggle('on',b.dataset.tab===curView)});
   $('fab').classList.toggle('on',curView==='home'||curView==='log');
-  var chip=$('prochip'); if(isPro()){chip.textContent='PRO · OWNED';chip.classList.add('owned')}else{chip.textContent='PRO · $0.99';chip.classList.remove('owned')}
+  var chip=$('prochip'); chip.textContent='PRO · INCLUDED';chip.classList.add('owned')
   document.documentElement.dataset.theme=S.theme||'dark';
 }
 function renderHome(){
@@ -416,7 +404,7 @@ function renderHome(){
 function yearChipsHtml(sel,lockedYears){
   return yearsPresent().map(function(y){
     var locked=lockedYears&&!isPro()&&y!==curYear();
-    return '<button class="chip'+(y===sel?' on':'')+'" data-act="year-pick" data-year="'+y+'">'+y+(locked?' · Pro':'')+'</button>';
+    return '<button class="chip'+(y===sel?' on':'')+'" data-act="year-pick" data-year="'+y+'">'+y+'</button>';
   }).join('');
 }
 function renderLog(){
@@ -471,28 +459,15 @@ function renderTotals(){
 function renderMore(){
   $('more-count').textContent=S.receipts.length;
   $('themebtn').textContent=(S.theme==='light')?'Light':'Dark';
-  $('more-prostatus').textContent=isPro()?'Active — purchased':'Not active';
+  $('more-prostatus').textContent='Full edition — everything included';
   $('catlist').innerHTML=CATS.map(function(c){
     var n=S.receipts.filter(function(r){return r.category===c}).length;
     return '<div class="kv"><span>'+esc(c)+'</span><span class="small muted">'+n+' receipt'+(n===1?'':'s')+'</span></div>';
   }).join('');
-  var bn=$('buybtn');
-  if(isPro()){bn.textContent='Pro owned — thank you.';bn.disabled=true;$('restorebtn').style.display='none';
-    $('prodesc').textContent='Pro is active on this device — unlimited receipts, every year\u2019s totals, the full accountant export and backup are all yours, forever.'}
-  else{bn.disabled=false;$('restorebtn').style.display='';
-    var b=window.__billing;
-    bn.textContent=(b&&b.status==='ready'&&b.price)?('Unlock Pro · '+b.price):'Unlock Pro · $0.99'}
-  billingNote();
 }
-function billingNote(){var b=window.__billing,el=$('billingnote');if(!el)return;
-  if(isPro()){el.textContent='Pro is active on this device.';return}
-  if(!b){el.textContent='';return}
-  if(b.status==='unavailable'){el.textContent="The App Store isn't reachable on this device, so checkout is unavailable here. On your iPhone, this button checks out through the App Store."}
-  else if(b.status==='ready'){el.textContent='Checkout runs through the App Store on this device.'}
-  else{el.textContent=''}}
 window.__billing=null;
 window.__setInsets=function(t,b){try{var r=document.documentElement.style;r.setProperty('--sat',(t|0)+'px');r.setProperty('--sab',(b|0)+'px')}catch(e){}};
-window.__onBilling=function(json){try{window.__billing=JSON.parse(json);if(window.__billing.owned)setPro(true,'purchase');renderMore()}catch(e){}};
+window.__onBilling=function(json){};
 window.__onNativeResume=function(){render()};
 
 /* ---------------- navigation + back ---------------- */
@@ -562,7 +537,7 @@ function saveReceipt(){
   var note=$('f-note').value.trim().slice(0,500);
   if(!curEdit&&!isPro()&&S.receipts.length>=FREE_CAP){
     closeSheets(); go('more');
-    toast('Free keeps 30 receipts — Pro is unlimited, $0.99 one time');
+    toast('Unlimited receipts — everything included');
     return;
   }
   if(curEdit){var r=S.receipts.filter(function(x){return x.id===curEdit})[0];
@@ -763,18 +738,16 @@ document.addEventListener('click',function(e){
   else if(act==='photo-pick'){$('photofile').click()}
   else if(act==='photo-remove'){editPhoto=null;setPhotoUI()}
   else if(act==='year-pick'){var y=+el.dataset.year;
-    if(!isPro()&&y!==curYear()){go('more');toast('Older years are Pro — $0.99, one time');return}
+    if(!isPro()&&y!==curYear()){go('more');toast('Older years are included');return}
     logYear=y; viewScroll.log=0; renderLog()}
   else if(act==='totals-year-pick'){var y2=+el.dataset.year;
-    if(!isPro()&&y2!==curYear()){go('more');toast('Every year\u2019s totals are Pro — $0.99, one time');return}
+    if(!isPro()&&y2!==curYear()){go('more');toast('Every year\u2019s totals are included');return}
     totalsYear=y2; renderTotals()}
-  else if(act==='buy'){if(window.BillingBridge)BillingBridge.buy()}
-  else if(act==='restore-purchase'){if(window.BillingBridge)BillingBridge.restore()}
-  else if(act==='export-csv'){if(!isPro()){toast('The accountant export is Pro');return} if(!S.receipts.length){toast('Log a receipt first');return} download('taxreceiptlog-receipts.csv',new Blob([buildCsv()],{type:'text/csv'})); toast('CSV saved to downloads')}
-  else if(act==='export-pdf'){if(!isPro()){toast('The accountant export is Pro');return} if(!S.receipts.length){toast('Log a receipt first');return} download('taxreceiptlog-summary.pdf',new Blob([buildPdf()],{type:'application/pdf'})); toast('PDF summary saved to downloads')}
-  else if(act==='export-zip'){if(!isPro()){toast('The accountant export is Pro');return} if(!S.receipts.some(function(r){return !!r.photo})){toast('No receipt photos yet — attach one to a receipt first');return} download('taxreceiptlog-photos.zip',buildZip()); toast('Photo ZIP saved to downloads')}
-  else if(act==='backup'){if(!isPro()){toast('Backup is Pro');return} doBackup()}
-  else if(act==='restore-open'){if(!isPro()){toast('Restore is Pro');return} $('restorefile').click()}
+  else if(act==='export-csv'){if(!isPro()){toast('The accountant export is included');return} if(!S.receipts.length){toast('Log a receipt first');return} download('taxreceiptlog-receipts.csv',new Blob([buildCsv()],{type:'text/csv'})); toast('CSV saved to downloads')}
+  else if(act==='export-pdf'){if(!isPro()){toast('The accountant export is included');return} if(!S.receipts.length){toast('Log a receipt first');return} download('taxreceiptlog-summary.pdf',new Blob([buildPdf()],{type:'application/pdf'})); toast('PDF summary saved to downloads')}
+  else if(act==='export-zip'){if(!isPro()){toast('The accountant export is included');return} if(!S.receipts.some(function(r){return !!r.photo})){toast('No receipt photos yet — attach one to a receipt first');return} download('taxreceiptlog-photos.zip',buildZip()); toast('Photo ZIP saved to downloads')}
+  else if(act==='backup'){if(!isPro()){toast('Backup is included');return} doBackup()}
+  else if(act==='restore-open'){if(!isPro()){toast('Restore is included');return} $('restorefile').click()}
   else if(act==='theme'){S.theme=(S.theme==='light')?'dark':'light';save();render()}
   else if(act==='erase'){askConfirm('Erase everything?','All receipts and photos on this phone will be deleted immediately. This cannot be undone.','Erase everything',function(){S.receipts=[];detailId=null;save();render();toast('Everything erased')})}
 });
